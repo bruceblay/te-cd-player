@@ -23,7 +23,6 @@ export const BUILT_IN_DISCS: BuiltIn[] = [
       ['/discs/untitled/03.m4a', '3', 185],
       ['/discs/untitled/04.m4a', '4', 480],
       ['/discs/untitled/05.m4a', '5', 483],
-      ['/discs/untitled/06.m4a', '6', 220],
     ],
   },
   {
